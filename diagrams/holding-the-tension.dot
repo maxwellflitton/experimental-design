@@ -1,0 +1,19 @@
+digraph holding_the_tension {
+  rankdir=LR;
+  bgcolor="white";
+  node [shape=box, style="rounded,filled", fillcolor="#f4f4f4",
+        fontname="Helvetica", fontsize=12, margin="0.2,0.12"];
+  edge [fontname="Helvetica", fontsize=10, color="#555555"];
+
+  contain [label="Contain\nthe area"];
+  repeat  [label="Let the agent\nrepeat boilerplate"];
+  watch   [label="Watch the\nchurn signal"];
+  settled [label="Churn has\nsettled?", shape=diamond, fillcolor="#fff3cd"];
+  cull    [label="Cull:\nabstract from evidence", fillcolor="#d4edda"];
+  review  [label="Review the\nabstraction only"];
+
+  contain -> repeat -> watch -> settled;
+  settled -> repeat [label="no"];
+  settled -> cull   [label="yes"];
+  cull -> review;
+}

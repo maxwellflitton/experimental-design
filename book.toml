@@ -1,0 +1,16 @@
+[book]
+title = "Experimental Design"
+description = "Chess moves for coding with LLMs"
+authors = ["Maxwell"]
+language = "en"
+src = "src"
+
+[build]
+create-missing = false
+
+[output.html]
+site-url = "/experimental-design/"
+git-repository-url = "https://github.com/maxwellflitton/experimental-design"
+edit-url-template = "https://github.com/maxwellflitton/experimental-design/edit/main/{path}"
+default-theme = "light"
+preferred-dark-theme = "navy"
